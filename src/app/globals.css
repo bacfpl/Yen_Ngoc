@@ -1,0 +1,28 @@
+:root {
+  --pink-light: #ffd1dc;
+  --pink-medium: #ff9eb5;
+  --pink-dark: #ff6f91;
+  --white: #ffffff;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, rgba(255, 209, 220, 0.8), rgba(255, 158, 181, 0.8)), url('/images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--pink-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
